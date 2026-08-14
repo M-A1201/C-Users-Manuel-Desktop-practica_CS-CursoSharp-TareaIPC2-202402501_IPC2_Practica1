@@ -1,0 +1,14 @@
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\bin\Debug\net10.0\202402501_IPC2_Practica1.exe
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\bin\Debug\net10.0\202402501_IPC2_Practica1.deps.json
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\bin\Debug\net10.0\202402501_IPC2_Practica1.runtimeconfig.json
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\bin\Debug\net10.0\202402501_IPC2_Practica1.dll
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\bin\Debug\net10.0\202402501_IPC2_Practica1.pdb
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\202402501_IPC2_Practica1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\202402501_IPC2_Practica1.AssemblyInfoInputs.cache
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\202402501_IPC2_Practica1.AssemblyInfo.cs
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\202402501_IPC2_Practica1.csproj.CoreCompileInputs.cache
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\202402501_IPC2_Practica1.dll
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\refint\202402501_IPC2_Practica1.dll
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\202402501_IPC2_Practica1.pdb
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\202402501_IPC2_Practica1.genruntimeconfig.cache
+C:\Users\Manuel\Desktop\practica_CS\CursoSharp\TareaIPC2\202402501_IPC2_Practica1\202402501_IPC2_Practica1\obj\Debug\net10.0\ref\202402501_IPC2_Practica1.dll
